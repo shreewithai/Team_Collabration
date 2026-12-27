@@ -1,6 +1,5 @@
 def calculate():
-    cal=a+b
-    print("Caluculation:",cal)
-a=10
-b=20
+    si = (1000 * 5 * 2) / 100
+    print("SI:", si)
+
 calculate()
